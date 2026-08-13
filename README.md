@@ -13,8 +13,14 @@ A small bash utility that displays the password of your Wi-Fi connection using N
 **Clone the repository:**
 
 ```
-git clone ...
+git clone https://github.com/Lennerxx/wifi-password.git
 ```
+**Go to the folder on your computer**:
+
+```
+cd wifi-password
+```
+
 **Execute the script file:**
 
 ```
